@@ -1,0 +1,7 @@
+# Core (triage + fallback PDF extraction + EPUB)
+pymupdf>=1.24
+beautifulsoup4>=4.12
+
+# Recommended for best-quality PDF extraction; REQUIRED for scanned PDFs (OCR).
+# Heavy install (~2 GB with models) — uncomment or install on demand:
+# docling>=2.0
